@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- VTE BankExtension bank names for faction mods -->
+  <SNI_EasternRepublicBank>Eastern Trade Bank of {FACTION_name}</SNI_EasternRepublicBank>
+  <SNI_CentralRepublicBank>Central Republic Treasury of {FACTION_name}</SNI_CentralRepublicBank>
+  <SNI_KingdomTreasury>Royal Treasury of {FACTION_name}</SNI_KingdomTreasury>
+  <SNI_ClanBank>Clan Vault of {FACTION_name}</SNI_ClanBank>
+  <SNI_FrontierBank>Frontier Bank of {FACTION_name}</SNI_FrontierBank>
+</LanguageData>

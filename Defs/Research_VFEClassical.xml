@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Gateway research projects that organize VFE Classical's 18 flat leaves into 4 branches -->
+
+  <ResearchProjectDef>
+    <defName>SNI_ClassicalMilitary</defName>
+    <label>classical military</label>
+    <description>Study classical-era military organization and tactics, opening the path to legionary equipment, siege engines, and signal infrastructure.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>VanillaExpanded</tab>
+    <researchViewX>9.00</researchViewX>
+    <researchViewY>0.70</researchViewY>
+    <tags>
+      <li>ClassicalStart</li>
+    </tags>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_ClassicalConstruction</defName>
+    <label>classical construction</label>
+    <description>Study classical-era building techniques — temperature control, bathing facilities, cement production, road networks, and funerary architecture.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>VanillaExpanded</tab>
+    <researchViewX>9.00</researchViewX>
+    <researchViewY>1.05</researchViewY>
+    <tags>
+      <li>ClassicalStart</li>
+    </tags>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_ClassicalCulture</defName>
+    <label>classical culture</label>
+    <description>Study classical-era cultural traditions — clothing, decorative mosaics, and theatrical performance.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>VanillaExpanded</tab>
+    <researchViewX>9.00</researchViewX>
+    <researchViewY>0.00</researchViewY>
+    <tags>
+      <li>ClassicalStart</li>
+    </tags>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_ClassicalEconomy</defName>
+    <label>classical economy</label>
+    <description>Study classical-era economic techniques — food preservation, bronze metallurgy, and luxury dye production.</description>
+    <baseCost>500</baseCost>
+    <techLevel>Neolithic</techLevel>
+    <tab>VanillaExpanded</tab>
+    <researchViewX>9.00</researchViewX>
+    <researchViewY>1.40</researchViewY>
+    <tags>
+      <li>ClassicalStart</li>
+    </tags>
+  </ResearchProjectDef>
+
+</Defs>

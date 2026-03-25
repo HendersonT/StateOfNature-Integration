@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>State of Nature - Integration</name>
+  <author>HiddenPrior</author>
+  <packageId>tyler.stateofnature.integration</packageId>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>Modpack cohesion mod for State of Nature. Consolidates research trees, reorganizes architect menus, disambiguates duplicate content, and improves cross-mod integration across ~452 mods.
+
+Does NOT require State of Nature Patch (MP sync mod) — works in singleplayer too.
+
+Load this LAST in your mod list (after all content mods and after State of Nature Patch if present).</description>
+  <loadAfter>
+    <li>ludeon.rimworld</li>
+    <li>tyler.stateofnature.patch</li>
+    <!-- Content mods we patch -->
+    <li>mlie.medicalsupplements</li>
+    <li>vat.epoeforked</li>
+    <li>frozensnowfox.advancedbionicsexpansion</li>
+    <li>sambucher.adogsaidanimalprosthetics2</li>
+    <li>vanillaexpanded.vfesecurity</li>
+    <li>aoba.fortress.neolithic</li>
+    <li>aoba.fortress.medieval</li>
+    <li>aoba.fortress.industrial</li>
+    <li>aoba.fortress.frontier</li>
+    <li>aoba.fortress.industrial.citadel</li>
+    <li>aoba.fortress.medieval.material</li>
+    <li>janson.weapontech</li>
+    <li>vanillaexpanded.vwe</li>
+    <li>vanillaexpanded.vwecoilguns</li>
+    <li>mlie.tabsorting</li>
+    <li>com.bymarcin.architecticons</li>
+    <li>dubwise.dubsbadhygiene</li>
+    <li>vanillaexpanded.vfefactory</li>
+    <li>supes.powerlogic.core</li>
+    <li>ratys.rtfuse</li>
+    <li>petetimessix.researchreinvented.steppingstones</li>
+    <li>oskarpotocki.vfe.classical</li>
+    <li>adaptive.primitivestorage</li>
+    <li>sbz.neatstorage</li>
+    <li>dubwise.rimefeller</li>
+    <!-- v2: Castle wall grouping, VTE bank extensions, security disambiguations -->
+    <li>oskarpotocki.vfe.medieval2</li>
+    <li>mlie.combatshields</li>
+    <li>vanillaexpanded.vanillatradingexpanded</li>
+    <li>oskarpotocki.vanillafactionsexpanded.settlersmodule</li>
+  </loadAfter>
+</ModMetaData>

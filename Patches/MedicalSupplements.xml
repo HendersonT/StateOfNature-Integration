@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medical Supplements (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <!-- Move Drug Cabinet to Storage tab -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="DrugCabinet"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Storage</designationCategory>
+          </value>
+        </li>
+        <!-- Move Drug Cabinet (Fridge) to Storage tab -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="DrugCabinet_Fridge"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Storage</designationCategory>
+          </value>
+        </li>
+        <!-- Move Drug Chemical Mixer + hoppers to Production tab -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MSDrugMixer"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Production</designationCategory>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MSDrugMixInput"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Production</designationCategory>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="MSDrugMixOutput"]/designationCategory</xpath>
+          <value>
+            <designationCategory>Production</designationCategory>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

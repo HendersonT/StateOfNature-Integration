@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- Consolidated research groups replacing Medical Supplements' ~35 individual drug projects -->
+
+  <ResearchProjectDef>
+    <defName>SNI_MSBotanical</defName>
+    <label>botanical cultivation</label>
+    <description>Cultivate medicinal plants — opium poppies for pain-relieving compounds and perrywinkle for anti-cancer alkaloids. A foundation for advanced pharmaceutical production.</description>
+    <baseCost>400</baseCost>
+    <techLevel>Medieval</techLevel>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_MSPrecursors</defName>
+    <label>pharmaceutical precursors</label>
+    <description>Master the foundational chemistry behind pharmaceutical production — glycerol extraction, phenol synthesis, lithium salt preparation, and mercury compound processing. Unlocks the Drug Chemical Mixer and essential precursor compounds.</description>
+    <baseCost>600</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>DrugProduction</li>
+      <li>BiofuelRefining</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_MSClinical</defName>
+    <label>clinical pharmaceuticals</label>
+    <description>Develop a comprehensive range of clinical medicines — painkillers, antibiotics, anti-inflammatories, burn treatments, prophylactics, immunizations, and other front-line medical supplies.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>SNI_MSPrecursors</li>
+      <li>MedicineProduction</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_MSPsychoactive</defName>
+    <label>psychoactive and pain compounds</label>
+    <description>Synthesize compounds for pain management, mood stabilization, and cognitive enhancement — including opiate-derived painkillers, antidepressants, sedatives, travel sickness remedies, and anti-cancer drugs derived from botanical sources.</description>
+    <baseCost>1000</baseCost>
+    <techLevel>Industrial</techLevel>
+    <prerequisites>
+      <li>SNI_MSPrecursors</li>
+      <li>SNI_MSBotanical</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>SNI_MSExperimental</defName>
+    <label>experimental biochemistry</label>
+    <description>Push the boundaries of pharmaceutical science — synthesize Metasis regenerative compounds, Antinites infection fighters, and Cerebrax cognitive enhancers.</description>
+    <baseCost>2000</baseCost>
+    <techLevel>Spacer</techLevel>
+    <prerequisites>
+      <li>SNI_MSClinical</li>
+    </prerequisites>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+  </ResearchProjectDef>
+
+</Defs>

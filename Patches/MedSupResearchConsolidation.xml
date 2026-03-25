@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Medical Supplements (Continued)</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <success>Always</success>
+      <operations>
+
+        <!-- ============================================================ -->
+        <!-- Phase 1: Retarget recipe prerequisites (RecipeDef)           -->
+        <!-- Uses singular researchPrerequisite field                     -->
+        <!-- ============================================================ -->
+
+        <!-- Group 1 (Botanical): MSOpiumPoppy, MSOpium, MSPerrywinkle -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/RecipeDef/researchPrerequisite[.="MSOpiumPoppy" or .="MSOpium" or .="MSPerrywinkle"]</xpath>
+          <value><researchPrerequisite>SNI_MSBotanical</researchPrerequisite></value>
+        </li>
+
+        <!-- Group 2 (Precursors): MSGlycerol, MSPhenol, MSLithiumSalts, MSMercury, MSDrugMixer, MSMultiVitamins -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/RecipeDef/researchPrerequisite[.="MSGlycerol" or .="MSPhenol" or .="MSLithiumSalts" or .="MSMercury" or .="MSDrugMixer" or .="MSMultiVitamins"]</xpath>
+          <value><researchPrerequisite>SNI_MSPrecursors</researchPrerequisite></value>
+        </li>
+
+        <!-- Group 3 (Clinical): MSAspirin, MSRimoxicillin, MSWipes, MSFireThroat, MSInhaler, MSAntitox,
+             MSProphylactics, MSRimedicrem, MSRimBurnEaze, MSImmunisation, MSContacts, MSRimtarol,
+             MSRimpeptic, MSAndrogen, MSRimProPlus -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/RecipeDef/researchPrerequisite[.="MSAspirin" or .="MSRimoxicillin" or .="MSWipes" or .="MSFireThroat" or .="MSInhaler" or .="MSAntitox" or .="MSProphylactics" or .="MSRimedicrem" or .="MSRimBurnEaze" or .="MSImmunisation" or .="MSContacts" or .="MSRimtarol" or .="MSRimpeptic" or .="MSAndrogen" or .="MSRimProPlus"]</xpath>
+          <value><researchPrerequisite>SNI_MSClinical</researchPrerequisite></value>
+        </li>
+
+        <!-- Group 4 (Psychoactive): MSRimzac, MSClarity, MSPlacebo, MSTravelPill,
+             MSRimCodamol, MSMorphine, MSVinca, MSVinacol -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/RecipeDef/researchPrerequisite[.="MSRimzac" or .="MSClarity" or .="MSPlacebo" or .="MSTravelPill" or .="MSRimCodamol" or .="MSMorphine" or .="MSVinca" or .="MSVinacol"]</xpath>
+          <value><researchPrerequisite>SNI_MSPsychoactive</researchPrerequisite></value>
+        </li>
+
+        <!-- Group 5 (Experimental): MSMetasis, MSAntinites, MSCerebrax -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/RecipeDef/researchPrerequisite[.="MSMetasis" or .="MSAntinites" or .="MSCerebrax"]</xpath>
+          <value><researchPrerequisite>SNI_MSExperimental</researchPrerequisite></value>
+        </li>
+
+        <!-- ============================================================ -->
+        <!-- Phase 2: Retarget building prerequisites (ThingDef)          -->
+        <!-- Drug Chemical Mixer + hoppers reference MSDrugMixer research -->
+        <!-- ============================================================ -->
+
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef/researchPrerequisites/li[.="MSDrugMixer"]</xpath>
+          <value><li>SNI_MSPrecursors</li></value>
+        </li>
+
+        <!-- ============================================================ -->
+        <!-- Phase 3: Retarget research project prerequisites             -->
+        <!-- Ultra/Stim projects reference absorbed projects              -->
+        <!-- ============================================================ -->
+
+        <!-- MSBattleStims, MSHealerMechSerum, MSMedicalMatUltra all reference MSMetasis -->
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ResearchProjectDef/prerequisites/li[.="MSMetasis"]</xpath>
+          <value><li>SNI_MSExperimental</li></value>
+        </li>
+
+        <!-- ============================================================ -->
+        <!-- Phase 4: Remove original research projects                   -->
+        <!-- ============================================================ -->
+
+        <!-- Group 1 (Botanical) -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ResearchProjectDef[defName="MSOpiumPoppy" or defName="MSOpium" or defName="MSPerrywinkle"]</xpath>
+        </li>
+
+        <!-- Group 2 (Precursors) -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ResearchProjectDef[defName="MSGlycerol" or defName="MSPhenol" or defName="MSLithiumSalts" or defName="MSMercury" or defName="MSDrugMixer" or defName="MSMultiVitamins"]</xpath>
+        </li>
+
+        <!-- Group 3 (Clinical) -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ResearchProjectDef[defName="MSAspirin" or defName="MSRimoxicillin" or defName="MSWipes" or defName="MSFireThroat" or defName="MSInhaler" or defName="MSAntitox" or defName="MSProphylactics" or defName="MSRimedicrem" or defName="MSRimBurnEaze" or defName="MSImmunisation" or defName="MSContacts" or defName="MSRimtarol" or defName="MSRimpeptic" or defName="MSAndrogen" or defName="MSRimProPlus"]</xpath>
+        </li>
+
+        <!-- Group 4 (Psychoactive) -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ResearchProjectDef[defName="MSRimzac" or defName="MSClarity" or defName="MSPlacebo" or defName="MSTravelPill" or defName="MSRimCodamol" or defName="MSMorphine" or defName="MSVinca" or defName="MSVinacol"]</xpath>
+        </li>
+
+        <!-- Group 5 (Experimental) -->
+        <li Class="PatchOperationRemove">
+          <xpath>Defs/ResearchProjectDef[defName="MSMetasis" or defName="MSAntinites" or defName="MSCerebrax"]</xpath>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

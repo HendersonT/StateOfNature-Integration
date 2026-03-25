@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Cavalry spikes: FT_CavalrySpike (Fortifications Neolithic) and VFES_CavalrySpikes (VFE Security) both "cavalry spikes" -->
+  <!-- FT's is a simple spiked barricade (Fortifications tab); VFES's is a single-use trap (Security tab) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Neolithic</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="FT_CavalrySpike"]/label</xpath>
+      <value>
+        <label>spiked barricade</label>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Ballistic shield: Apparel_BallisticShield (Combat Shields — worn) and FT_BallisticShield (Fort. Frontier — deployed building) -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortification Industrial - Frontier</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="FT_BallisticShield"]/label</xpath>
+      <value>
+        <label>deployable ballistic shield</label>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <DesignationCategoryDef>
+    <defName>SNI_Fortifications</defName>
+    <label>Fortifications</label>
+    <order>215</order>
+  </DesignationCategoryDef>
+</Defs>

@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Add VTE BankExtension to faction mods so the Trading Terminal has more than one bank option.
+       Without DLC, only OutlanderCivil has a bank (Empire requires Royalty).
+       Loan terms are lore-appropriate per faction. -->
+
+  <!-- VFE Classical: Eastern Republic — trade-focused, best loan terms -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Trading Expanded</li>
+      <li>Vanilla Factions Expanded - Classical</li>
+    </mods>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/FactionDef[defName="VFEC_EasternRepublic"]</xpath>
+      <value>
+        <li Class="VanillaTradingExpanded.BankExtension">
+          <bankNameKey>SNI_EasternRepublicBank</bankNameKey>
+          <feesByGoodwill>
+            <points>
+              <li>(-100, 0.35)</li>
+              <li>(-50, 0.25)</li>
+              <li>(0, 0.15)</li>
+              <li>(50, 0.08)</li>
+              <li>(100, 0.03)</li>
+            </points>
+          </feesByGoodwill>
+          <loanOptions>
+            <li>
+              <loanNameKey>VTE.QuickCashLoan</loanNameKey>
+              <fixedLoanAmount>8000</fixedLoanAmount>
+              <fixedRepayAmount>10000</fixedRepayAmount>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>12</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.01</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.ShortTermLoan</loanNameKey>
+              <loanAmountPerDeposit>0.75</loanAmountPerDeposit>
+              <repayAmountPerDeposit>0.75</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>60</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.01</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.LongTermLoan</loanNameKey>
+              <loanAmountPerDeposit>1.5</loanAmountPerDeposit>
+              <repayAmountPerDeposit>1.5</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>120</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.01</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.MortgageLoan</loanNameKey>
+              <loanAmountPerDeposit>2.5</loanAmountPerDeposit>
+              <repayAmountPerDeposit>3</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>300</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.01</overdueInterestEveryDay>
+            </li>
+          </loanOptions>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- VFE Classical: Central Republic — cultural center, moderate terms -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Trading Expanded</li>
+      <li>Vanilla Factions Expanded - Classical</li>
+    </mods>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/FactionDef[defName="VFEC_CentralRepublic"]</xpath>
+      <value>
+        <li Class="VanillaTradingExpanded.BankExtension">
+          <bankNameKey>SNI_CentralRepublicBank</bankNameKey>
+          <feesByGoodwill>
+            <points>
+              <li>(-100, 0.4)</li>
+              <li>(-50, 0.3)</li>
+              <li>(0, 0.2)</li>
+              <li>(50, 0.1)</li>
+              <li>(100, 0.05)</li>
+            </points>
+          </feesByGoodwill>
+          <loanOptions>
+            <li>
+              <loanNameKey>VTE.QuickCashLoan</loanNameKey>
+              <fixedLoanAmount>6000</fixedLoanAmount>
+              <fixedRepayAmount>9000</fixedRepayAmount>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>12</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.02</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.ShortTermLoan</loanNameKey>
+              <loanAmountPerDeposit>0.5</loanAmountPerDeposit>
+              <repayAmountPerDeposit>0.5</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>60</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.02</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.LongTermLoan</loanNameKey>
+              <loanAmountPerDeposit>1</loanAmountPerDeposit>
+              <repayAmountPerDeposit>1</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>120</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.02</overdueInterestEveryDay>
+            </li>
+          </loanOptions>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- VFEM2: Civil Kingdom — royal treasury, high caps but conservative -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Trading Expanded</li>
+      <li>Vanilla Factions Expanded - Medieval 2</li>
+    </mods>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/FactionDef[defName="VFEM2_KingdomCivil"]</xpath>
+      <value>
+        <li Class="VanillaTradingExpanded.BankExtension">
+          <bankNameKey>SNI_KingdomTreasury</bankNameKey>
+          <feesByGoodwill>
+            <points>
+              <li>(-100, 0.5)</li>
+              <li>(-50, 0.35)</li>
+              <li>(0, 0.25)</li>
+              <li>(50, 0.15)</li>
+              <li>(100, 0.08)</li>
+            </points>
+          </feesByGoodwill>
+          <loanOptions>
+            <li>
+              <loanNameKey>VTE.QuickCashLoan</loanNameKey>
+              <fixedLoanAmount>12000</fixedLoanAmount>
+              <fixedRepayAmount>18000</fixedRepayAmount>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>10</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.03</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.LongTermLoan</loanNameKey>
+              <loanAmountPerDeposit>2</loanAmountPerDeposit>
+              <repayAmountPerDeposit>2.5</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>180</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.03</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.MortgageLoan</loanNameKey>
+              <loanAmountPerDeposit>3</loanAmountPerDeposit>
+              <repayAmountPerDeposit>4</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>300</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.03</overdueInterestEveryDay>
+            </li>
+          </loanOptions>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- VFEM2: Civil Clan — smaller clan bank, basic terms -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Trading Expanded</li>
+      <li>Vanilla Factions Expanded - Medieval 2</li>
+    </mods>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/FactionDef[defName="VFEM2_CivilClan"]</xpath>
+      <value>
+        <li Class="VanillaTradingExpanded.BankExtension">
+          <bankNameKey>SNI_ClanBank</bankNameKey>
+          <feesByGoodwill>
+            <points>
+              <li>(-100, 0.45)</li>
+              <li>(-50, 0.3)</li>
+              <li>(0, 0.2)</li>
+              <li>(50, 0.12)</li>
+              <li>(100, 0.06)</li>
+            </points>
+          </feesByGoodwill>
+          <loanOptions>
+            <li>
+              <loanNameKey>VTE.QuickCashLoan</loanNameKey>
+              <fixedLoanAmount>4000</fixedLoanAmount>
+              <fixedRepayAmount>6000</fixedRepayAmount>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>15</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.02</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.ShortTermLoan</loanNameKey>
+              <loanAmountPerDeposit>0.5</loanAmountPerDeposit>
+              <repayAmountPerDeposit>0.5</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>45</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.02</overdueInterestEveryDay>
+            </li>
+          </loanOptions>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- VFE Settlers: Civil Settlers — frontier banking, fast but risky -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Trading Expanded</li>
+      <li>Vanilla Factions Expanded - Settlers</li>
+    </mods>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>/Defs/FactionDef[defName="SettlerCivil"]</xpath>
+      <value>
+        <li Class="VanillaTradingExpanded.BankExtension">
+          <bankNameKey>SNI_FrontierBank</bankNameKey>
+          <feesByGoodwill>
+            <points>
+              <li>(-100, 0.5)</li>
+              <li>(-50, 0.35)</li>
+              <li>(0, 0.25)</li>
+              <li>(50, 0.15)</li>
+              <li>(100, 0.08)</li>
+            </points>
+          </feesByGoodwill>
+          <loanOptions>
+            <li>
+              <loanNameKey>VTE.QuickCashLoan</loanNameKey>
+              <fixedLoanAmount>3000</fixedLoanAmount>
+              <fixedRepayAmount>5000</fixedRepayAmount>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>8</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.05</overdueInterestEveryDay>
+            </li>
+            <li>
+              <loanNameKey>VTE.ShortTermLoan</loanNameKey>
+              <loanAmountPerDeposit>0.5</loanAmountPerDeposit>
+              <repayAmountPerDeposit>0.5</repayAmountPerDeposit>
+              <transactionFeesIncluded>true</transactionFeesIncluded>
+              <loanRepayPeriodDays>30</loanRepayPeriodDays>
+              <overdueInterestEveryDay>0.05</overdueInterestEveryDay>
+            </li>
+          </loanOptions>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

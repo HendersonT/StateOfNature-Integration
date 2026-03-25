@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Classical</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+
+        <!-- Military branch: shields, weapons, armor, siege, beacons -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="VFEC_HeavyShieldMaking" or defName="VFEC_LegionaryArmaments" or defName="VFEC_LegionnaireArmor" or defName="VFEC_CenturionArmor" or defName="VFEC_Scorpion" or defName="VFEC_Beacons"]</xpath>
+          <value>
+            <prerequisites>
+              <li>SNI_ClassicalMilitary</li>
+            </prerequisites>
+          </value>
+        </li>
+
+        <!-- Construction branch: temperature, baths, crafting, cement, crematorium, roads -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="VFEC_TemperatureControl" or defName="VFEC_Thermaebath" or defName="VFEC_CraftingBench" or defName="VFEC_CementMaking" or defName="VFEC_WoodfiredCrematorium" or defName="VFEC_RoadBuilding"]</xpath>
+          <value>
+            <prerequisites>
+              <li>SNI_ClassicalConstruction</li>
+            </prerequisites>
+          </value>
+        </li>
+
+        <!-- Culture branch: togas, mosaics, drama -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="VFEC_Togas" or defName="VFEC_Mosaics" or defName="VFEC_DramaAndComedy"]</xpath>
+          <value>
+            <prerequisites>
+              <li>SNI_ClassicalCulture</li>
+            </prerequisites>
+          </value>
+        </li>
+
+        <!-- Economy branch: meat drying, bronze, tyrian dye -->
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ResearchProjectDef[defName="VFEC_MeatDrying" or defName="VFEC_BronzeWorking" or defName="VFEC_TyrianProduction"]</xpath>
+          <value>
+            <prerequisites>
+              <li>SNI_ClassicalEconomy</li>
+            </prerequisites>
+          </value>
+        </li>
+
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

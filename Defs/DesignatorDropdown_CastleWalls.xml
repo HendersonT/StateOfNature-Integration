@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- Groups the two "castle wall" buildings under one dropdown in the architect menu -->
+  <DesignatorDropdownGroupDef>
+    <defName>SNI_CastleWalls</defName>
+  </DesignatorDropdownGroupDef>
+</Defs>

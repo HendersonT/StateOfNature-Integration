@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- VFE Medieval 2: Rename "castle wall" to "fortified castle wall" and add to dropdown -->
+  <!-- VFEM2 castle wall: 750 HP, 10 stuff, degrades to low cover when damaged -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Vanilla Factions Expanded - Medieval 2</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="VFEM2_CastleWall"]/label</xpath>
+          <value>
+            <label>fortified castle wall</label>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="VFEM2_CastleWall"]</xpath>
+          <value>
+            <designatorDropdown>SNI_CastleWalls</designatorDropdown>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Fortifications - Medieval: Rename "castle wall" to "reinforced castle wall" and add to dropdown -->
+  <!-- FT castle wall: 1000 HP, 20 stuff, weak to explosions -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Medieval</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_CastleWall"]/label</xpath>
+          <value>
+            <label>reinforced castle wall</label>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="FT_CastleWall"]</xpath>
+          <value>
+            <designatorDropdown>SNI_CastleWalls</designatorDropdown>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

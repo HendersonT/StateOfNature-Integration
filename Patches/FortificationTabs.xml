@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Move Fortifications mod buildings from Security into dedicated Fortifications tab -->
+
+  <!-- Fortifications - Neolithic -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Neolithic</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_CavalrySpike"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Ditch"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Fortifications - Medieval -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Medieval</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_ReinforcedDitch"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Turret_RockBox"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Turret_SwivelGun"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Fortifications - Medieval - Material -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Medieval - Material</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="FT_DryStack"]/designationCategory</xpath>
+      <value><designationCategory>SNI_Fortifications</designationCategory></value>
+    </match>
+  </Operation>
+
+  <!-- Fortifications - Industrial -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortifications - Industrial</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Barrier"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_BarrierDiagonal"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_TankTrap"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Tetrapods"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Trench"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_Platform"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Fortification Industrial - Frontier -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortification Industrial - Frontier</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_BarbedWire"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FT_BallisticShield"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <!-- Fortification Industrial - Citadel -->
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Fortification Industrial - Citadel</li>
+    </mods>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FTC_Katyusha_Turret"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FTC_TurretTwinHeavyFlak"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FTC_SandBag1x2c"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="FTC_SandBag2x2c"]/designationCategory</xpath>
+          <value><designationCategory>SNI_Fortifications</designationCategory></value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

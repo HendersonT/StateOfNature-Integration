@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- "Deep Wells" label collision: DBH (water wells) vs Rimefeller (oil wells) -->
+  <!-- Both show as "Deep Wells" in research tree — rename each for clarity -->
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Dubs Bad Hygiene</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="DeepWells"]/label</xpath>
+      <value>
+        <label>deep water wells</label>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Rimefeller</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ResearchProjectDef[defName="DeepOilWells"]/label</xpath>
+      <value>
+        <label>deep oil extraction</label>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>

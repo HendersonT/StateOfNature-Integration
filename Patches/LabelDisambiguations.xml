@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Three mods define buildings labeled "weapon rack" — disambiguate for search/UI clarity -->
+  <!-- VFE Core's Shelf_WeaponRack keeps "weapon rack" as the canonical version -->
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Adaptive Primitive Storage</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="ASF_WeaponRack"]/label</xpath>
+      <value>
+        <label>primitive weapon rack</label>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[sbz] Neat Storage</li>
+    </mods>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="sbz_WeaponRack"]/label</xpath>
+      <value>
+        <label>neat weapon rack</label>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>
